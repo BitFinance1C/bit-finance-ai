@@ -17,7 +17,7 @@
 "handler_type": "Внешняя обработка",
 "file": "create_payment_request_epf.json",
 "epf_file": "create_payment_request_epf.epf",
-"version": 1,
+"version": 2,
 "author": "bit-finance",
 "tags": ["заявка", "расход", "оплата", "планирование", "внешняя обработка"]
 },
